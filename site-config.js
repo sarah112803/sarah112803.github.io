@@ -17,13 +17,13 @@ window.SITE_CONFIG = {
   courseTitle: "데이터베이스 실습",
 
   // 선생님 성함
-  teacherName: "홍길동",
+  teacherName: "윤수현",
 
   // 학교(소속) 이름
-  schoolName: "한국중학교",
+  schoolName: "근명고등학교",
 
   // 학기 표시
-  semester: "2026학년도 1학기",
+  semester: "2026학년도 2학기",
 
   // 첫 화면 제목 아래에 나오는 소개 문장
   siteSubtitle: "설치 없이 브라우저에서 바로 실행하는 SQL·ERD 실습 도구입니다. 모든 작업은 내 컴퓨터 안에서만 처리되고, 데이터가 외부로 전송되지 않습니다.",
